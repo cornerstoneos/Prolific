@@ -169,7 +169,7 @@ header .btn{padding:8px 12px}
 
 <section id="t-calendar" class="hide">
   <h1>Calendar</h1>
-  <p class="muted">Availability = open hours − blocks − bookings (30-min travel buffer, 12 h notice, Sundays closed, shoots end 2 h before sunset, 3 h Nov–Feb). Public page: <a href="../book.html" target="_blank">book.html</a></p>
+  <p class="muted">Availability = open hours − blocks − bookings (30-min travel buffer, 12 h notice, Sundays open, shoots end 2 h before sunset, 3 h Nov–Feb). Public page: <a href="../book.html" target="_blank">book.html</a></p>
 
   <h2>Upcoming bookings <small><button class="chip" onclick="openBooking()">+ Booking</button></small></h2>
   <div id="bkList"></div>
@@ -177,7 +177,7 @@ header .btn{padding:8px 12px}
   <h2>Open hours <small>set per week</small></h2>
   <div class="filters"><select id="ohWeek"></select><button class="chip" onclick="copyPrevWeek()">Copy previous week</button></div>
   <div class="scroll"><table id="ohTable"></table></div>
-  <form class="f" id="ohForm"><label>Day<select name="weekday"><option value="1">Mon</option><option value="2">Tue</option><option value="3">Wed</option><option value="4">Thu</option><option value="5">Fri</option><option value="6">Sat</option></select></label><label>From<input type="time" name="starts" value="08:00" required/></label><label>To<input type="time" name="ends" value="17:00" required/></label><div><button class="btn" type="submit" style="margin-top:18px">Add hours</button></div></form>
+  <form class="f" id="ohForm"><label>Day<select name="weekday"><option value="1">Mon</option><option value="2">Tue</option><option value="3">Wed</option><option value="4">Thu</option><option value="5">Fri</option><option value="6">Sat</option><option value="0">Sun</option></select></label><label>From<input type="time" name="starts" value="08:00" required/></label><label>To<input type="time" name="ends" value="17:00" required/></label><div><button class="btn" type="submit" style="margin-top:18px">Add hours</button></div></form>
 
   <h2>Blocks <small>times you physically can't be somewhere</small></h2>
   <div id="blkList"></div>
