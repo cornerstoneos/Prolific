@@ -156,6 +156,7 @@ function showErr(m){ $('bookErr').textContent=m; $('bookErr').classList.remove('
 function alertFounder(p){  // best effort; the booking is already saved
   const data={'form-name':'booking', service:svc.label, when:fmtDay(slot.s)+' '+fmtTime(slot.s)+' ET', name:p.name, company:p.company, email:p.email, phone:p.phone, address:p.address, unit:p.unit, onsite_contact:p.onsite_contact, notes:p.notes};
   fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()}).catch(()=>{});
+  if (window.prolificPing) prolificPing('booking');
 }
 function showConfirm(res, p){
   const s=new Date(res.starts_at), e=new Date(res.ends_at);
@@ -168,4 +169,5 @@ function showConfirm(res, p){
 }
 loadServices();
 </script>
+<script src="notify.js"></script>
 </body></html>
